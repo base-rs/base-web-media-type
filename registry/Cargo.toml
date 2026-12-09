@@ -2,7 +2,7 @@
 name = "base-web-media-type-registry"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.87"
+rust-version = "1.88"
 license = "MIT"
 description = "Registered media types with their encodings and filename extensions"
 repository = "https://github.com/base-rs/base-web-media-type"
